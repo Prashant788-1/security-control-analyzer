@@ -1,0 +1,5 @@
+{
+  "name": "Security Control Analyzer",
+  "description": "A web-based application to help security engineers review system security configurations, identify misconfigurations, and suggest secure improvements.",
+  "requestFramePermissions": []
+}
